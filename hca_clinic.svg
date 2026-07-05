@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 288">
+  <defs>
+    <style>
+      .cls-1 {
+        font-size: 30px;
+      }
+
+      .cls-1, .cls-2, .cls-3 {
+        fill: #4a101c;
+      }
+
+      .cls-4, .cls-5 {
+        font-size: 24px;
+      }
+
+      .cls-4, .cls-5, .cls-6 {
+        fill: #02154d;
+      }
+
+      .cls-5 {
+        letter-spacing: 0em;
+      }
+
+      .cls-7 {
+        fill: #ffba42;
+      }
+
+      .cls-2 {
+        letter-spacing: -.03em;
+      }
+
+      .cls-8 {
+        fill: #002650;
+      }
+
+      .cls-9 {
+        font-family: Ethnocentric-Regular, Ethnocentric;
+        font-size: 40px;
+      }
+    </style>
+  </defs>
+  <circle class="cls-8" cx="212.66" cy="144" r="56.47"/>
+  <ellipse cx="207.95" cy="111" rx=".02" ry="23.47"/>
+  <circle class="cls-7" cx="206.33" cy="144.23" r="51"/>
+  <text class="cls-9" transform="translate(135.42 158.29)"><tspan class="cls-6" x="0" y="0">H</tspan><tspan class="cls-2" x="37.56" y="0">C</tspan><tspan class="cls-3" x="73.12" y="0">A</tspan></text>
+  <text transform="translate(277.09 138.18)"><tspan><tspan class="cls-1" x="0" y="0">C</tspan><tspan class="cls-4" x="18.54" y="0">linic</tspan></tspan></text>
+  <text transform="translate(276.03 172.92)"><tspan><tspan class="cls-1" x="0" y="0">A</tspan><tspan class="cls-5" x="19.73" y="0">u</tspan><tspan class="cls-4" x="34.24" y="0">diologist</tspan></tspan></text>
+</svg>

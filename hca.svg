@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 133.71 112.94">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ffba42;
+      }
+
+      .cls-2 {
+        letter-spacing: -.03em;
+      }
+
+      .cls-2, .cls-3 {
+        fill: #4a101c;
+      }
+
+      .cls-4 {
+        fill: #002650;
+      }
+
+      .cls-5 {
+        font-family: Ethnocentric-Regular, Ethnocentric;
+        font-size: 40px;
+      }
+    </style>
+  </defs>
+  <circle class="cls-4" cx="77.24" cy="56.47" r="56.47"/>
+  <ellipse cx="72.53" cy="23.47" rx=".02" ry="23.47"/>
+  <circle class="cls-1" cx="70.91" cy="56.69" r="51"/>
+  <text class="cls-5" transform="translate(0 70.76)"><tspan class="cls-4" x="0" y="0">H</tspan><tspan class="cls-2" x="37.56" y="0">C</tspan><tspan class="cls-3" x="73.12" y="0">A</tspan></text>
+</svg>
